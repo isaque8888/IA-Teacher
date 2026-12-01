@@ -7,13 +7,21 @@ O AI Teacher é um aplicativo voltado a pessoas que estão começando a aprender
  
 #Programas para rodar o projeto#
  
-== Python3.15.2 (Mais atual até o momento):
+== Python3.13:
  
-Link: https://www.python.org/ftp/python/3.15.2/python-3.15.2-amd64.exe
+Link: https://apps.microsoft.com/detail/9PNRBTZXMB4Z?hl=neutral&gl=BR&ocid=pdpshare
  
 == VS Code:
  
 Link: https://code.visualstudio.com/thank-you?dv=win&build=stable
+ 
+== Ollama:
+ 
+Link: https://ollama.com/download
+ 
+== Ollama Models (modelos de IA que podem ser instalados):
+ 
+Link: https://ollama.com/search
  
  
  
