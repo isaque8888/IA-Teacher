@@ -27,7 +27,7 @@ Link: https://ollama.com/search
  
 ## Referência de tempo de geração de questão de acordo com o Hardware
  
-### Modelo usado: qwen3.5:8b:
+### Modelo usado: qwen3.5:4b:
  
 - Intel UHD Graphics 600 (Celeron N4020 +8Gb Ram) --- Tempo: ≈>60m/Questão (Testado)
  
