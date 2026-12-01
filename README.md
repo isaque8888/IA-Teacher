@@ -11,21 +11,31 @@ O AI Teacher é um aplicativo voltado a pessoas que estão começando a aprender
  
 Link: https://apps.microsoft.com/detail/9PNRBTZXMB4Z?hl=neutral&gl=BR&ocid=pdpshare
  
+—————————————————————————————————————————————
+ 
 - VS Code:
  
 Link: https://code.visualstudio.com/thank-you?dv=win&build=stable
+ 
+—————————————————————————————————————————————
  
 - CanIRunAI (site para verificar IAs locais do Ollama que podem rodar melhor de acordo com a configuração do Hardware):
  
 Link: https://canirunai.kc1t.com/pt-BR
  
+—————————————————————————————————————————————
+ 
 - Ollama:
  
 Link: https://ollama.com/download
  
+—————————————————————————————————————————————
+ 
 - Ollama Models (modelos de IA que podem ser instalados):
  
 Link: https://ollama.com/search
+ 
+—————————————————————————————————————————————
  
  
  
