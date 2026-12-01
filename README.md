@@ -5,34 +5,36 @@ O AI Teacher é um aplicativo voltado a pessoas que estão começando a aprender
  
  
  
-#Programas para rodar o projeto#
+## Programas para rodar o projeto
  
-== Python3.13:
+- Python3.13:
  
 Link: https://apps.microsoft.com/detail/9PNRBTZXMB4Z?hl=neutral&gl=BR&ocid=pdpshare
  
-== VS Code:
+- VS Code:
  
 Link: https://code.visualstudio.com/thank-you?dv=win&build=stable
  
-== Ollama:
+- Ollama:
  
 Link: https://ollama.com/download
  
-== Ollama Models (modelos de IA que podem ser instalados):
+- Ollama Models (modelos de IA que podem ser instalados):
  
 Link: https://ollama.com/search
  
  
  
-#Referência de tempo de geração de questão de acordo com o Hardwere#
+## Referência de tempo de geração de questão de acordo com o Hardware
  
-== Modelo usado: qwen3.5:8b:
+### Modelo usado: qwen3.5:8b:
  
-R7 200s 2Gb --- Tempo: ≈
+- Intel UHD Graphics 600 (Celeron N4020 +8Gb Ram) --- Tempo: ≈>60m/Questão (Testado)
  
-RX 570 8Gb --- Tempo: ≈2:32m/q
+- R7 200s 2Gb (FX-4100 +8Gb Ram) --- Tempo: ≈35m/Questão (Estimativa)
  
-GTX 1650 4Gb --- Tempo: ≈
+- RX 570 8Gb --- Tempo: ≈10m/Questão (Testado)
  
-RTX 3060 12Gb --- Tempo: ≈
+- GTX 1650 4Gb --- Tempo: ≈7m/Questão (Testado)
+ 
+- RTX 3060 12Gb --- Tempo: ≈2m/Questão (Estimativa)
