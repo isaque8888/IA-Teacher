@@ -15,6 +15,10 @@ Link: https://apps.microsoft.com/detail/9PNRBTZXMB4Z?hl=neutral&gl=BR&ocid=pdpsh
  
 Link: https://code.visualstudio.com/thank-you?dv=win&build=stable
  
+- CanIRunAI (site para verificar IAs locais do Ollama que podem rodar melhor de acordo com a configuração do Hardware):
+ 
+Link: https://canirunai.kc1t.com/pt-BR
+ 
 - Ollama:
  
 Link: https://ollama.com/download
