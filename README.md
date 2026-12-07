@@ -4,6 +4,15 @@
 O AI Teacher é um aplicativo voltado a pessoas que estão começando a aprender programação, com foco inicial em Python. A proposta combina exercícios gerados por inteligência artificial, correção automatizada, orientação contextualizada e acompanhamento do desempenho. O objetivo é ajudar o estudante a compreender os problemas e construir suas próprias soluções, em vez de apenas receber respostas prontas.
  
  
+
+## Vídeos
+ 
+### Apresentação do projeto
+[![AI Teacher: tutora de Python com IA local para iniciantes (projeto APC, UnB)](https://img.youtube.com/vi/eloQTuO_rqk/hqdefault.jpg)](https://youtu.be/eloQTuO_rqk)
+ 
+### Tutorial de instalação (passo a passo, Windows)
+[![Como instalar o AI Teacher (passo a passo, Windows)](https://img.youtube.com/vi/FUi9C4vU15w/hqdefault.jpg)](https://youtu.be/FUi9C4vU15w)
+
  
 ## Programas para rodar o projeto
  
