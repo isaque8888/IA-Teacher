@@ -54,10 +54,10 @@ Link: https://ollama.com/search
  
 - Intel UHD Graphics 600 (Celeron N4020 +8Gb Ram) --- Tempo: ≈>60m/Questão (Testado)
  
-- R7 200s 2Gb (FX-4100 +8Gb Ram) --- Tempo: ≈35m/Questão (Estimativa)
+- R7 200s 2Gb (FX-4100 +8Gb Ram) --- Tempo: ≈35m/Questão (Estimativa feita por IA)
  
 - RX 570 8Gb --- Tempo: ≈10m/Questão (Testado)
  
 - GTX 1650 4Gb --- Tempo: ≈7m/Questão (Testado)
  
-- RTX 3060 12Gb --- Tempo: ≈2m/Questão (Estimativa)
+- RTX 3060 12Gb --- Tempo: ≈2m/Questão (Estimativa feita por IA)
