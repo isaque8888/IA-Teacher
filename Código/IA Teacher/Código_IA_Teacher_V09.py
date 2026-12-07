@@ -4,7 +4,6 @@ import os
 import random
 import io
 import sys
-import contextlib
 
 #Variáveis#
 historico = ''
